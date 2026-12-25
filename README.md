@@ -9,7 +9,7 @@ Scrape Lazada with a JSON API. This repo has working Python examples for DataGur
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [Lazada Product Details](#lazada-product-details) | Get product details from a Lazada product URL, including price, discount, ratings, purchase options, specifications, images, seller and delivery information. | $0.0032 | [https://dataguru.cc/apis/lazada-product-details/](https://dataguru.cc/apis/lazada-product-details/) |
-| [Lazada Product Search](#lazada-product-search) | Search Lazada in Singapore, Malaysia, the Philippines, Thailand, Vietnam or Indonesia by keyword and get matching products with titles, prices, discounts, ratings, units sold, images and sellers. | $0.0032 | [https://dataguru.cc/apis/lazada-product-search/](https://dataguru.cc/apis/lazada-product-search/) |
+| [Lazada Product Search](#lazada-product-search) | Search Lazada in Singapore, Malaysia, the Philippines, Thailand, Vietnam or Indonesia by keyword and get matching products with titles, prices, discounts, ratings, units sold, images and sellers. | $0.129 | [https://dataguru.cc/apis/lazada-product-search/](https://dataguru.cc/apis/lazada-product-search/) |
 
 ## Quick start
 
@@ -128,7 +128,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Lazada in Singapore, Malaysia, the Philippines, Thailand, Vietnam or Indonesia by keyword and get matching products with titles, prices, discounts, ratings, units sold, images and sellers.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/search`
-- Price: $0.0032 per successful request ($3.20 per 1,000)
+- Price: $0.129 per successful request ($129.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/lazada-product-search/
 - Documentation: https://dataguru.cc/documentation/lazada-product-search/

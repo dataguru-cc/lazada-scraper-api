@@ -2,7 +2,7 @@
 
 Runs DataGuru's Lazada APIs and prints the JSON they return:
   - Lazada Product Details: $0.0032 per successful request ($3.20 per 1,000)
-  - Lazada Product Search: $0.0032 per successful request ($3.20 per 1,000)
+  - Lazada Product Search: $0.129 per successful request ($129.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt
