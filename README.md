@@ -45,7 +45,7 @@ Get product details from a Lazada product URL, including price, discount, rating
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/details`
 - Price: $0.0032 per successful request ($3.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/lazada-product-details/
 - Documentation: https://dataguru.cc/documentation/lazada-product-details/
 
@@ -129,7 +129,7 @@ Search Lazada in Singapore, Malaysia, the Philippines, Thailand, Vietnam or Indo
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/search`
 - Price: $0.129 per successful request ($129.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/lazada-product-search/
 - Documentation: https://dataguru.cc/documentation/lazada-product-search/
 
